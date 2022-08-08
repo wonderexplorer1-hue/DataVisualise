@@ -1,12 +1,10 @@
 import { Button, Stack } from "@mui/material"
 import { Container } from "@mui/system"
-import Navbar from "../../navbar/v1/navbar"
 import styles from './landing.module.scss'
 
 const Landing = () => {
     return (
         <>
-            <Navbar />
             <Container component={'div'}>
                 <h1 className={styles.h1}>Visualize</h1>
                 <h1 className={styles.h1}>Data</h1>

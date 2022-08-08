@@ -1,10 +1,11 @@
 import type { NextPage } from 'next'
 import PageWrapper from '../src/contents/page-essential/page-wrapper'
+import Product from '../src/contents/product-page/v1/product'
 
 const Home: NextPage = () => {
     return (
         <PageWrapper>
-            <h2>Hello product</h2>
+            <Product />
         </PageWrapper>
     )
 }
