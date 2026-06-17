@@ -1,5 +1,5 @@
 import { createTheme } from '@mui/material/styles';
-import { green, lightBlue, red} from '@mui/material/colors';
+import { red, grey } from '@mui/material/colors';
 
 export const theme = createTheme({
     palette: {
@@ -8,7 +8,7 @@ export const theme = createTheme({
             main: red[400],
         },
         secondary: {
-            main: green[500],
+            main: grey[500],
         },
         // info: {
         
